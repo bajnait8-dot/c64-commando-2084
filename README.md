@@ -1,5 +1,5 @@
 # Commando 2084 for the Commodore 64
-
+SZABADON MÜKÖDIK
 [![Commando 2084](https://img.youtube.com/vi/iXdx9jOd0Ho/0.jpg)](https://www.youtube.com/watch?v=iXdx9jOd0Ho)
 
 Commando 2084 is game for the Commodoreo 64.
